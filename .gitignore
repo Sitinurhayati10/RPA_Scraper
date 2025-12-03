@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+ENV/
+
+# Environment Variables
+.env
+config.ini
+
+# Logs
+logs/
+*.log
+
+# Output Data (jangan simpan hasil scraping di Git)
+*.csv
+*.xlsx
+*.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Selenium Driver
+chromedriver.exe
+chromedriver
+geckodriver.exe
